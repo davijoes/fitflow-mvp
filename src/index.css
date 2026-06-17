@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #090909;
+  --bg2: #111111;
+  --bg3: #1a1a1a;
+  --bg4: #242424;
+  --bg5: #2e2e2e;
+  --accent: #d4ff3f;
+  --accent-dim: rgba(212,255,63,0.12);
+  --accent2: #ff5c35;
+  --accent2-dim: rgba(255,92,53,0.12);
+  --blue: #4da6ff;
+  --blue-dim: rgba(77,166,255,0.12);
+  --green: #3ddc84;
+  --green-dim: rgba(61,220,132,0.12);
+  --red: #ff5555;
+  --red-dim: rgba(255,85,85,0.12);
+  --amber: #ffb830;
+  --text: #f2f2f2;
+  --text2: #9a9a9a;
+  --text3: #5a5a5a;
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --nav-h: 68px;
+  --header-h: 60px;
+  --font: 'DM Sans', sans-serif;
+  --font-display: 'Bebas Neue', sans-serif;
+}
+
+html { background: var(--bg); }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
+
+#root { min-height: 100dvh; }
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 3px; height: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg5); border-radius: 2px; }
+
+/* Utility */
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
